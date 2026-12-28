@@ -10,7 +10,7 @@
   "CreatedByURL": "https://github.com/Tencent",
   "EnabledByDefault": true,
   "MarketplaceURL" : "",
-  "CanContainContent": true,
+  "CanContainContent": false,
   "CanBeUsedWithUnrealHeaderTool" : true,
   "Modules": [
     {
